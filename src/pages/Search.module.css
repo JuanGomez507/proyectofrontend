@@ -1,0 +1,18 @@
+.wrap { background: linear-gradient(180deg, #1a0a2e, var(--bg-dark)); min-height: 80vh; padding: 4rem 2rem 2rem; }
+.title { font-size: 2rem; font-weight: 700; opacity: 0.35; text-align: center; margin-bottom: 0.4rem; }
+.sub { color: var(--muted); text-align: center; font-size: 14px; margin-bottom: 2rem; }
+.searchBox { background: #fff; border-radius: 12px; padding: 14px 20px; display: flex; align-items: center; gap: 12px; max-width: 700px; margin: 0 auto 2rem; }
+.searchBox span { color: #aaa; font-size: 18px; }
+.searchBox input { background: transparent; border: none; outline: none; color: #111; font-size: 16px; flex: 1; font-family: var(--font); }
+.results { max-width: 700px; margin: 0 auto; }
+.empty { text-align: center; margin-top: 4rem; color: var(--muted); }
+.emptyIcon { font-size: 3rem; opacity: 0.3; margin-bottom: 1rem; }
+.result { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: 0.75rem; display: flex; justify-content: space-between; align-items: center; transition: border-color 0.2s; cursor: pointer; }
+.result:hover { border-color: var(--purple); }
+.rSym { font-size: 12px; color: var(--muted); font-family: var(--mono); }
+.rName { font-weight: 600; font-size: 15px; }
+.rRight { text-align: right; }
+.rVal { font-size: 1.1rem; font-weight: 700; font-family: var(--mono); }
+.rChg { font-size: 13px; }
+.up { color: var(--green); }
+.down { color: var(--red); }

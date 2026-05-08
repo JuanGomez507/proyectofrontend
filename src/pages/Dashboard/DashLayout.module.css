@@ -1,0 +1,94 @@
+.topbar {
+  background: #050510;
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--purple), var(--magenta));
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+}
+
+.backBtn {
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+.backBtn:hover { color: var(--text); background: var(--bg-card2); }
+
+.userBadge { display: flex; align-items: center; gap: 10px; }
+.avatar { width: 34px; height: 34px; background: #3b82f6; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; color: #fff; }
+.userInfo { font-size: 13px; }
+.uname { font-weight: 600; }
+.uemail { color: var(--muted); font-size: 11px; }
+
+.layout { display: grid; grid-template-columns: 260px 1fr; min-height: calc(100vh - 58px); }
+
+.sidebar {
+  background: #0a0a1a;
+  border-right: 1px solid var(--border);
+  padding: 1.5rem 1rem;
+}
+
+.sideTitle { font-weight: 700; font-size: 0.95rem; padding: 0 0.5rem; margin-bottom: 1.25rem; display: flex; align-items: center; gap: 8px; }
+
+.sideLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+.sideLink:hover { background: var(--bg-card2); color: var(--text); }
+.sideLinkActive { background: linear-gradient(135deg, var(--purple), var(--magenta)) !important; color: #fff !important; }
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: var(--red);
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font);
+  margin-top: 1rem;
+  width: 100%;
+  transition: background 0.2s;
+}
+.logoutBtn:hover { background: var(--bg-card2); }
+
+.content { background: var(--bg-dark); padding: 2rem; }

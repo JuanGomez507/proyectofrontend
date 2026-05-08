@@ -1,0 +1,41 @@
+.hero { background: linear-gradient(135deg, #1a0a2e, #2d1b69); padding: 3rem 2rem 1.5rem; }
+.hero h1 { font-size: 2rem; font-weight: 700; opacity: 0.4; margin-bottom: 0.4rem; }
+.hero p { color: var(--muted); font-size: 14px; }
+
+.tabs { display: flex; border-bottom: 1px solid var(--border); padding: 0 2rem; }
+.tab { background: transparent; border: none; color: var(--muted); font-size: 14px; padding: 12px 20px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; font-family: var(--font); transition: color 0.2s; }
+.tab:hover { color: var(--text); }
+.tabActive { color: var(--text) !important; border-bottom-color: var(--purple2) !important; }
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding: 1.5rem 2rem; }
+.card { background: #fff; color: #111; border-radius: 12px; padding: 1.25rem; position: relative; transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(139,92,246,0.15); }
+.star { position: absolute; top: 12px; right: 12px; background: transparent; border: none; cursor: pointer; color: #ccc; font-size: 18px; transition: color 0.2s; }
+.star:hover { color: #f59e0b; }
+.ticker { font-size: 11px; color: #888; margin-bottom: 0.2rem; font-family: var(--mono); }
+.mktName { font-size: 1rem; font-weight: 700; margin-bottom: 0.4rem; }
+.mktVal { font-size: 1.55rem; font-weight: 800; margin-bottom: 0.2rem; font-family: var(--mono); }
+.mktChg { font-size: 13px; font-weight: 600; margin-bottom: 0.75rem; }
+.up { color: var(--green); }
+.down { color: var(--red); }
+.stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; font-size: 13px; color: #333; }
+.lbl { font-size: 11px; color: #888; margin-bottom: 2px; }
+
+.chartWrap { padding: 0 2rem; }
+.chartCard { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+.chartTop { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; }
+.chartName { font-size: 1.1rem; font-weight: 600; }
+.chartVal { font-size: 1.8rem; font-weight: 800; font-family: var(--mono); margin: 0.3rem 0; }
+.chartChg { font-size: 13px; }
+.periods { display: flex; gap: 6px; }
+.pbtn { background: transparent; border: 1px solid var(--border); color: var(--muted); padding: 5px 12px; border-radius: 6px; font-size: 12px; cursor: pointer; font-family: var(--font); transition: all 0.2s; }
+.pbtn:hover { border-color: var(--purple); color: var(--text); }
+.pbtnActive { background: var(--purple) !important; border-color: var(--purple) !important; color: #fff !important; }
+
+.descGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 1.5rem 2rem; }
+.descCard { background: #fff; color: #111; border-radius: 12px; padding: 1.5rem; }
+.descCard h3 { font-size: 15px; font-weight: 700; margin-bottom: 0.75rem; }
+.descCard p { font-size: 13px; color: #444; line-height: 1.65; }
+.descRow { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #eee; font-size: 14px; }
+.descRow:last-child { border-bottom: none; }
+.descRow span { color: #666; }

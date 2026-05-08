@@ -1,0 +1,31 @@
+.hero { background: linear-gradient(180deg, #1a0a2e, var(--bg-dark)); padding: 4rem 2rem; text-align: center; }
+.hero h1 { font-size: 2rem; font-weight: 700; margin-bottom: 0.75rem; }
+.hero p { color: var(--muted); max-width: 600px; margin: 0 auto; font-size: 15px; line-height: 1.6; }
+
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 2rem; }
+.card { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 12px; padding: 1.75rem; }
+.icon { width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; font-size: 20px; }
+.card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.5rem; }
+.card p { color: var(--muted); font-size: 14px; line-height: 1.65; }
+
+.descBox { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 12px; margin: 0 2rem 2rem; padding: 2rem; }
+.descBox h2 { text-align: center; margin-bottom: 1rem; font-size: 1.25rem; }
+.descBox p { color: var(--muted); font-size: 14px; line-height: 1.7; margin-bottom: 0.75rem; }
+.descBox p:last-child { margin-bottom: 0; }
+
+.impSection { padding: 2rem; background: linear-gradient(180deg, var(--bg-dark), #1a0a2e); }
+.impSection h2 { text-align: center; margin-bottom: 1.5rem; font-size: 1.25rem; }
+.impCards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.impCard { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; }
+.impCard h4 { font-weight: 700; margin-bottom: 0.5rem; font-size: 14px; }
+.impCard p { color: var(--muted); font-size: 13px; line-height: 1.55; }
+
+.techSection { background: #0a0a1a; border-top: 1px solid var(--border); padding: 2.5rem 2rem; text-align: center; }
+.techIcon { width: 46px; height: 46px; background: var(--bg-card2); border: 1px solid var(--border); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-size: 16px; font-family: var(--mono); color: var(--purple2); }
+.techSection h2 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+.techSection > p { color: var(--muted); font-size: 13px; margin-bottom: 1.5rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+.techCards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; max-width: 700px; margin: 0 auto; }
+.techCard { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem; text-align: center; }
+.techEmoji { font-size: 1.75rem; margin-bottom: 0.5rem; }
+.techName { font-size: 14px; font-weight: 700; margin-bottom: 0.2rem; }
+.techDesc { font-size: 12px; color: var(--muted); }
