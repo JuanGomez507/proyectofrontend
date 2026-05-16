@@ -79,3 +79,18 @@
 .legendDot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
 
 .badgeDown { background: #fee2e2; color: #dc2626; padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+
+/* Modal */
+.modalOverlay { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.modal { background: #fff; border-radius: 14px; padding: 1.75rem; width: 380px; max-width: 90vw; color: #111; }
+.modalTitle { font-size: 1rem; font-weight: 700; color: #1e293b; margin-bottom: 1.25rem; }
+.modalField { margin-bottom: 1rem; }
+.modalField label { display: block; font-size: 13px; color: #555; margin-bottom: 0.35rem; }
+.modalField input { width: 100%; border: 1px solid #ddd; border-radius: 8px; padding: 9px 12px; font-size: 14px; font-family: var(--font); box-sizing: border-box; outline: none; }
+.modalField input:focus { border-color: #7c3aed; }
+.modalActions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 1.25rem; }
+
+/* Dropdown menu */
+.dropMenu { position: absolute; right: 0; top: 28px; background: #fff; border: 1px solid #eee; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); z-index: 100; min-width: 160px; overflow: hidden; }
+.dropItem { display: block; width: 100%; padding: 10px 14px; font-size: 13px; color: #333; background: none; border: none; text-align: left; cursor: pointer; font-family: var(--font); }
+.dropItem:hover { background: #f5f5f5; }

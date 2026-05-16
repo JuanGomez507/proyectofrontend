@@ -8,11 +8,17 @@ export default function Login() {
   const navigate = useNavigate()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+  const [error, setError] = useState('')
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    login(email || 'juan@email.com')
-    navigate('/dashboard')
+    setError('')
+    const result = login(email, password)
+    if (result.ok) {
+      navigate('/dashboard')
+    } else {
+      setError(result.error)
+    }
   }
 
   return (
@@ -30,7 +36,7 @@ export default function Login() {
             <label>Correo electrónico</label>
             <div className={styles.inputWrap}>
               <span>✉️</span>
-              <input type="email" placeholder="tu@email.com" value={email} onChange={e => setEmail(e.target.value)} />
+              <input type="email" placeholder="tu@email.com" value={email} onChange={e => setEmail(e.target.value)} required />
             </div>
           </div>
 
@@ -40,8 +46,10 @@ export default function Login() {
           </div>
           <div className={styles.inputWrap} style={{ marginBottom: '0.75rem' }}>
             <span>🔒</span>
-            <input type="password" placeholder="••••••••" value={password} onChange={e => setPassword(e.target.value)} />
+            <input type="password" placeholder="••••••••" value={password} onChange={e => setPassword(e.target.value)} required />
           </div>
+
+          {error && <p style={{ color: '#e53e3e', fontSize: '0.85rem', marginBottom: '0.5rem' }}>{error}</p>}
 
           <label className={styles.checkRow}>
             <input type="checkbox" /> Recordar mi sesión

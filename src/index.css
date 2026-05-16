@@ -37,3 +37,21 @@ input, textarea { font-family: var(--font); }
 
 .up { color: var(--green); }
 .down { color: var(--red); }
+
+/* ── Accessibility overrides ── */
+body.a11y-contrast {
+  filter: contrast(1.6) brightness(1.05);
+}
+body.a11y-contrast img {
+  filter: contrast(1.2);
+}
+
+body.a11y-underline a {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+body.a11y-spacing * {
+  line-height: 1.9 !important;
+  letter-spacing: 0.02em !important;
+}

@@ -26,6 +26,23 @@ export default function Reportes() {
   const [loading, setLoading]       = useState(true)
   const [isLive, setIsLive]         = useState(false)
 
+  const exportCSV = () => {
+    const rows = [
+      ['Índice', 'Símbolo', 'Región', 'Precio', 'Cambio', '% Cambio', 'Estado'],
+      ...(quotes.length > 0 ? quotes : TRACKED).map(q => [
+        q.name, q.sym, q.region, q.val || '—', q.chg || '—', q.pct || '—', q.up ? 'Alcista' : 'Bajista',
+      ]),
+    ]
+    const csv  = rows.map(r => r.join(',')).join('\n')
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' })
+    const url  = URL.createObjectURL(blob)
+    const a    = document.createElement('a')
+    a.href     = url
+    a.download = `reporte_global_finance_${new Date().toISOString().slice(0, 10)}.csv`
+    a.click()
+    URL.revokeObjectURL(url)
+  }
+
   async function load() {
     setLoading(true)
     const liveQuotes = await Promise.all(TRACKED.map(t => fetchQuote(t.sym)))
@@ -81,7 +98,7 @@ export default function Reportes() {
           <button className={styles.btnBlue} onClick={load} disabled={loading} style={{ opacity:loading ? 0.6:1 }}>
             {loading ? '⏳' : '↻'} Actualizar
           </button>
-          <button className={styles.btnBlue}>⬇ Exportar reporte</button>
+          <button className={styles.btnBlue} onClick={exportCSV}>⬇ Exportar reporte</button>
         </div>
       </div>
 

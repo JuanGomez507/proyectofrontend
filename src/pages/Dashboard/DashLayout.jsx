@@ -26,10 +26,10 @@ export default function DashLayout({ children }) {
         </Link>
         <Link to="/" className={styles.backBtn}>← Volver al inicio</Link>
         <div className={styles.userBadge}>
-          <div className={styles.avatar}>{user?.initials || 'Juan Gomez'}</div>
+          <div className={styles.avatar}>{user?.initials || '?'}</div>
           <div className={styles.userInfo}>
-            <div className={styles.uname}>{user?.name || 'Juan David Gomez'}</div>
-            <div className={styles.uemail}>{user?.email || 'juandg@ejemplo.com'}</div>
+            <div className={styles.uname}>{user?.name || ''}</div>
+            <div className={styles.uemail}>{user?.email || ''}</div>
           </div>
         </div>
       </div>
